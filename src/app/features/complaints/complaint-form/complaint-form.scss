@@ -1,0 +1,24 @@
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+
+  mat-card {
+    padding: 24px;
+  }
+
+  mat-card-title {
+    margin-bottom: 24px;
+    font-size: 24px;
+  }
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}

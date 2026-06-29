@@ -1,0 +1,42 @@
+<div class="dashboard">
+  <h1>📊 Dashboard</h1>
+
+  <div class="stats-grid">
+    <mat-card class="stat-card pending">
+      <mat-card-content>
+        <div class="stat-number">{{ pending }}</div>
+        <div class="stat-label">⏳ En attente</div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat-card in-progress">
+      <mat-card-content>
+        <div class="stat-number">{{ inProgress }}</div>
+        <div class="stat-label">🔄 En cours</div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat-card resolved">
+      <mat-card-content>
+        <div class="stat-number">{{ resolved }}</div>
+        <div class="stat-label">✅ Résolues</div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat-card rejected">
+      <mat-card-content>
+        <div class="stat-number">{{ rejected }}</div>
+        <div class="stat-label">❌ Rejetées</div>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  <div class="actions">
+    <a mat-raised-button color="primary" routerLink="/complaints/new">
+      + Nouvelle Plainte
+    </a>
+    <a mat-stroked-button routerLink="/complaints">
+      Voir toutes les plaintes
+    </a>
+  </div>
+</div>

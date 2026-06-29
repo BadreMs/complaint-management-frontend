@@ -1,0 +1,39 @@
+.dashboard {
+  h1 {
+    margin-bottom: 24px;
+    color: #333;
+  }
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  text-align: center;
+  border-radius: 12px !important;
+
+  .stat-number {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+
+  .stat-label {
+    font-size: 16px;
+    color: #666;
+  }
+
+  &.pending { border-top: 4px solid #ff9800; }
+  &.in-progress { border-top: 4px solid #2196f3; }
+  &.resolved { border-top: 4px solid #4caf50; }
+  &.rejected { border-top: 4px solid #f44336; }
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}
